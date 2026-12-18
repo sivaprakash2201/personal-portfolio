@@ -157,7 +157,6 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.2; }
 .floating-badge i { color: var(--accent); }
 .floating-badge--1 { top: 8%; left: 0; }
 .floating-badge--2 { top: 48%; right: -4%; animation-delay: -1.5s; }
-.floating-badge--3 { bottom: 6%; left: 4%; animation-delay: -3s; }
 .hero__scroll {
   position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%);
   color: var(--muted); animation: bounce 2s infinite; padding: 8px;
@@ -200,7 +199,7 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.2; }
 }
 
 /* ---------- 8. SKILLS ---------- */
-.skills__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.skills__grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
 .skill-card {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   padding: 26px; transition: transform .3s, border-color .3s;
